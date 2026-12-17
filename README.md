@@ -16,6 +16,9 @@
 ## 🎥 Video
 ▶️ [Watch our NALI 2026 video (Google Drive)](https://drive.google.com/file/d/1au2up9_Dd_qKOwEggFJrNlcq2m0lrOtb/view?usp=drive_link)
 
+## 📄 Submission File
+The video link submitted in PDF format: [Assignment1_Group3_VideoLink.pdf](Assignment1_Group3_VideoLink.pdf)
+
 ## 📖 Overview
 **New Academia Learning Innovation (NALI) 2026** is an exhibition of teaching and learning innovations organised by Universiti Teknologi Malaysia (UTM) through the UTM Centre for Advancement in Digital and Flexible Learning (UTM CDex) and the UTM Centre for Curriculum and Academic Quality (UTM CAQ). It took place on **28–29 October 2026** under the theme ***Human-AI Synergy in Pedagogy***: educators showed how AI can support teaching and learning without replacing human judgement.
 
