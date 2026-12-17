@@ -1,4 +1,4 @@
-# Reflection — Wong Jun Xiang (Group Leader)
+# Reflection — Wong Jun Xiang 
 **Poster:** Iridescent Grove: Smart Teleprompter with Adaptive Voice-Responsive Text Navigation
 
 **1. Did the activity benefit me?**
